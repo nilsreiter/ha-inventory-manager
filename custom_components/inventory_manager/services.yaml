@@ -41,3 +41,11 @@ consume:
             - "night"
             - "week"
             - "month"
+fill:
+  fields:
+    device_id:
+      selector:
+        device:
+          multiple: true
+          filter:
+            - integration: inventory_manager

@@ -83,6 +83,16 @@
           "description": "Wie viele Einheiten werden eingelagert?"
         }
       }
+    },
+    "fill": {
+      "name": "Auffüllen",
+      "description": "Fügt eine Paketmenge zum Vorrat hinzu, basierend auf dem Paketmenge-Wert des Geräts. Keine Parameter erforderlich.",
+      "fields": {
+        "device_id": {
+          "name": "Objekt",
+          "description": "Die Objekte, deren Vorrat geändert wird."
+        }
+      }
     }
   },
   "selector": {
@@ -106,6 +116,9 @@
             "pcs.": "Stk."
           }
         }
+      },
+      "package_quantity_entity": {
+        "name": "Paketmenge"
       },
       "morning_entity": {
         "name": "Morgens"

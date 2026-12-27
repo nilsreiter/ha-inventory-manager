@@ -83,6 +83,16 @@
           "description": "How many pieces are added to the supply?"
         }
       }
+    },
+    "fill": {
+      "name": "Fill",
+      "description": "Adds one package quantity to the supply of each item.",
+      "fields": {
+        "device_id": {
+          "name": "Item",
+          "description": "The items to change."
+        }
+      }
     }
   },
   "selector": {
@@ -101,6 +111,9 @@
     "number": {
       "supply_entity": {
         "name": "Supply"
+      },
+      "package_quantity_entity": {
+        "name": "Package Quantity"
       },
       "morning_entity": {
         "name": "Morning"
