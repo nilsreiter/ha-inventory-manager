@@ -111,8 +111,6 @@ def async_setup_services(hass: HomeAssistant) -> None:
 
     hass.services.async_register(DOMAIN, SERVICE_FILL, fill, FILL_SCHEMA)
 
-    hass.services.async_register(DOMAIN, SERVICE_FILL, fill, FILL_SCHEMA)
-
     hass.services.async_register(DOMAIN, SERVICE_CONSUME, consume, CONSUME_SCHEMA)
     hass.services.async_register(DOMAIN, SERVICE_STORE, store, STORE_SCHEMA)
 

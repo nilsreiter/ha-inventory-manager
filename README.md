@@ -64,7 +64,6 @@ For detailed HACS custom repository instructions, see the [HACS documentation](h
 | **Item Name** | Yes | Name of the item (e.g., "Vetmedin 5mg", "Dishwasher Tabs") | - |
 | **Item Size** | No | Size or quantity in relation to unit of measure (eg. 20mg) | - |
 | **Item Unit** | No | Unit of measurement (e.g., "pcs", "tablets", "tabs") | "pcs." |
-| **Package Quantity** | No | Total Units in a new Package, used for Fill | 0 |
 | **Item Vendor** | No | Manufacturer or vendor name | - |
 | **Item Agent** | No | Additional identifier (e.g., active ingredient) | - |
 | **Max Consumption** | Yes | Maximum allowed consumption per time slot | 5.0 |
@@ -231,22 +230,20 @@ target:
 
 ### `inventory_manager.fill`
 
-Increases the supply count by the package_quantity.
+Adds one package to the supply of each targeted item. The size of a package is the item's Package Quantity, which must be greater than 0.
 
 ```yaml
-service: inventory_manager.fill
+action: inventory_manager.fill
 target:
   entity_id: number.vetmedin_5mg_supply
 ```
 
 **Parameters**:
-- `amount` (required): Number of items added (positive integer)
-- `target.entity_id` (required): The supply entity to add to
+- `target` (required): The items to fill. Works the same way as for `consume` and `store`.
 
 **Example Use Cases**:
-- Add new supplies after shopping
-- Trigger from NFC tag when new package is opened
-- Button press when restocking
+- Add a new package after shopping
+- Trigger from an NFC tag when you restock
 
 ## Automation Examples
 

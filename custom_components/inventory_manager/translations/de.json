@@ -86,7 +86,13 @@
     },
     "fill": {
       "name": "Auffüllen",
-      "description": "Fügt eine Paketmenge zum Vorrat hinzu, basierend auf dem Paketmenge-Wert des Geräts. Keine Parameter erforderlich."
+      "description": "Fügt eine Paketmenge zum Vorrat hinzu, basierend auf dem Paketmenge-Wert des Geräts. Keine Parameter erforderlich.",
+      "fields": {
+        "device_id": {
+          "name": "Objekt",
+          "description": "Die Objekte, deren Vorrat geändert wird."
+        }
+      }
     }
   },
   "selector": {
