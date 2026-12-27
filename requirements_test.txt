@@ -1,2 +1,5 @@
 # Pins the Home Assistant version the tests run against
-pytest-homeassistant-custom-component==0.13.375
+pytest-homeassistant-custom-component==0.13.374
+# Not pinned by the above, and newer releases drop functions its fixtures patch.
+# Keep in step with homeassistant/package_constraints.txt when bumping.
+habluetooth==7.1.2
